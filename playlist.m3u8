@@ -1,0 +1,16 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:11
+#EXT-X-MEDIA-SEQUENCE:1763979192
+
+
+#EXTINF:10.000000,
+http://smart.dxjc.pp.ua/smt.php?id=Trans7_eko&ts=065548_1763979192.ts
+#EXTINF:9.560000,
+http://smart.dxjc.pp.ua/smt.php?id=Trans7_eko&ts=065558_1763979193.ts
+#EXTINF:9.920000,
+http://smart.dxjc.pp.ua/smt.php?id=Trans7_eko&ts=065607_1763979194.ts
+#EXTINF:10.520000,
+http://smart.dxjc.pp.ua/smt.php?id=Trans7_eko&ts=065618_1763979195.ts
+#EXTINF:9.840000,
+http://smart.dxjc.pp.ua/smt.php?id=Trans7_eko&ts=065628_1763979196.ts
